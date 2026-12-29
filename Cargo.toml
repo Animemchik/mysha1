@@ -1,0 +1,16 @@
+[package]
+name = "mysha1"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+[features]
+inspect = []
+
+[[bench]]
+name = "digest"
+harness = false
+
+[dev-dependencies]
+sha1 = "0.11.0"
